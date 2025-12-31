@@ -1,0 +1,3 @@
+[submodule "assistive-gym"]
+	path = assistive-gym
+	url = https://github.com/Healthcare-Robotics/assistive-gym.git

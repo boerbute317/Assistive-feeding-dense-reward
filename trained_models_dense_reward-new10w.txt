@@ -1,0 +1,622 @@
+2025-04-30 17:34:31,726 WARNING util.py:39 -- Install gputil for GPU system monitoring.
+2025-04-30 17:34:31,859 INFO trainable.py:482 -- Restored on 10.13.64.129 from checkpoint: ./trained_models_dense_reward-new10w/ppo\FeedingSawyer-v1\checkpoint_6\checkpoint-6
+2025-04-30 17:34:31,859 INFO trainable.py:489 -- Current state after restoring: {'_iteration': 6, '_timesteps_total': None, '_time_total': 365.9357373714447, '_episodes_total': 576}
+
+--- Advanced Metrics ---
+Food drops: 6
+Food hits human: 3
+Smoothness (higher is better): 0.0089
+Path efficiency: 0.2289
+Energy consumption: 0.4283
+Steps taken: 200
+Task completion time: 5.39 seconds
+------------------------
+
+Reward total: 590.21, mean force: 0.08, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 1
+Food hits human: 0
+Smoothness (higher is better): 0.0089
+Path efficiency: 0.2895
+Energy consumption: 0.3866
+Steps taken: 200
+Task completion time: 4.50 seconds
+------------------------
+
+Reward total: 852.87, mean force: 0.54, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 5
+Food hits human: 6
+Smoothness (higher is better): 0.0089
+Path efficiency: 0.3168
+Energy consumption: 0.3863
+Steps taken: 200
+Task completion time: 2.35 seconds
+------------------------
+
+Reward total: 758.10, mean force: 0.83, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0097
+Path efficiency: 0.2623
+Energy consumption: 0.3893
+Steps taken: 200
+Task completion time: 2.06 seconds
+------------------------
+
+Reward total: 770.18, mean force: 0.42, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 1
+Smoothness (higher is better): 0.0089
+Path efficiency: 0.2540
+Energy consumption: 0.3800
+Steps taken: 200
+Task completion time: 1.94 seconds
+------------------------
+
+Reward total: 952.79, mean force: 0.53, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0096
+Path efficiency: 0.2486
+Energy consumption: 0.3896
+Steps taken: 200
+Task completion time: 2.56 seconds
+------------------------
+
+Reward total: 690.69, mean force: 0.39, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0095
+Path efficiency: 0.2398
+Energy consumption: 0.3791
+Steps taken: 200
+Task completion time: 1.88 seconds
+------------------------
+
+Reward total: 799.19, mean force: 0.25, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 2
+Smoothness (higher is better): 0.0094
+Path efficiency: 0.2236
+Energy consumption: 0.3727
+Steps taken: 200
+Task completion time: 2.34 seconds
+------------------------
+
+Reward total: 826.76, mean force: 0.44, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 3
+Food hits human: 2
+Smoothness (higher is better): 0.0097
+Path efficiency: 0.2365
+Energy consumption: 0.4246
+Steps taken: 200
+Task completion time: 2.32 seconds
+------------------------
+
+Reward total: 711.19, mean force: 0.36, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 4
+Food hits human: 3
+Smoothness (higher is better): 0.0092
+Path efficiency: 0.2376
+Energy consumption: 0.3785
+Steps taken: 200
+Task completion time: 2.34 seconds
+------------------------
+
+Reward total: 677.31, mean force: 0.29, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2469
+Energy consumption: 0.3814
+Steps taken: 200
+Task completion time: 2.42 seconds
+------------------------
+
+Reward total: 706.20, mean force: 0.35, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 5
+Food hits human: 3
+Smoothness (higher is better): 0.0094
+Path efficiency: 0.2253
+Energy consumption: 0.4052
+Steps taken: 200
+Task completion time: 2.24 seconds
+------------------------
+
+Reward total: 671.21, mean force: 0.18, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 4
+Food hits human: 2
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2488
+Energy consumption: 0.3742
+Steps taken: 200
+Task completion time: 2.14 seconds
+------------------------
+
+Reward total: 769.12, mean force: 0.13, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0095
+Path efficiency: 0.2678
+Energy consumption: 0.3852
+Steps taken: 200
+Task completion time: 2.07 seconds
+------------------------
+
+Reward total: 873.60, mean force: 0.17, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 4
+Smoothness (higher is better): 0.0087
+Path efficiency: 0.2909
+Energy consumption: 0.3977
+Steps taken: 200
+Task completion time: 2.32 seconds
+------------------------
+
+Reward total: 765.52, mean force: 0.46, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 6
+Food hits human: 4
+Smoothness (higher is better): 0.0094
+Path efficiency: 0.2482
+Energy consumption: 0.4085
+Steps taken: 200
+Task completion time: 1.98 seconds
+------------------------
+
+Reward total: 754.57, mean force: 0.20, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 4
+Food hits human: 1
+Smoothness (higher is better): 0.0090
+Path efficiency: 0.2916
+Energy consumption: 0.3871
+Steps taken: 200
+Task completion time: 2.12 seconds
+------------------------
+
+Reward total: 775.02, mean force: 0.19, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 3
+Food hits human: 3
+Smoothness (higher is better): 0.0098
+Path efficiency: 0.2581
+Energy consumption: 0.3963
+Steps taken: 200
+Task completion time: 2.16 seconds
+------------------------
+
+Reward total: 723.34, mean force: 0.27, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0102
+Path efficiency: 0.2615
+Energy consumption: 0.4147
+Steps taken: 200
+Task completion time: 2.42 seconds
+------------------------
+
+Reward total: 823.28, mean force: 0.24, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 0
+Smoothness (higher is better): 0.0096
+Path efficiency: 0.2683
+Energy consumption: 0.3779
+Steps taken: 200
+Task completion time: 2.30 seconds
+------------------------
+
+Reward total: 761.74, mean force: 0.24, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0089
+Path efficiency: 0.2093
+Energy consumption: 0.4102
+Steps taken: 200
+Task completion time: 1.80 seconds
+------------------------
+
+Reward total: 850.85, mean force: 0.07, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0097
+Path efficiency: 0.2773
+Energy consumption: 0.3870
+Steps taken: 200
+Task completion time: 2.18 seconds
+------------------------
+
+Reward total: 913.95, mean force: 0.14, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0094
+Path efficiency: 0.2389
+Energy consumption: 0.3992
+Steps taken: 200
+Task completion time: 2.32 seconds
+------------------------
+
+Reward total: 743.90, mean force: 0.34, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 8
+Food hits human: 6
+Smoothness (higher is better): 0.0092
+Path efficiency: 0.2594
+Energy consumption: 0.3979
+Steps taken: 200
+Task completion time: 2.15 seconds
+------------------------
+
+Reward total: 636.91, mean force: 0.37, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 1
+Smoothness (higher is better): 0.0087
+Path efficiency: 0.2485
+Energy consumption: 0.3979
+Steps taken: 200
+Task completion time: 2.38 seconds
+------------------------
+
+Reward total: 926.53, mean force: 0.36, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0089
+Path efficiency: 0.2862
+Energy consumption: 0.3856
+Steps taken: 200
+Task completion time: 2.33 seconds
+------------------------
+
+Reward total: 730.47, mean force: 0.41, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 4
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2608
+Energy consumption: 0.3994
+Steps taken: 200
+Task completion time: 2.20 seconds
+------------------------
+
+Reward total: 781.97, mean force: 0.49, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0084
+Path efficiency: 0.2491
+Energy consumption: 0.3981
+Steps taken: 200
+Task completion time: 1.99 seconds
+------------------------
+
+Reward total: 985.00, mean force: 1.01, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 3
+Food hits human: 4
+Smoothness (higher is better): 0.0095
+Path efficiency: 0.2370
+Energy consumption: 0.3773
+Steps taken: 200
+Task completion time: 2.15 seconds
+------------------------
+
+Reward total: 754.90, mean force: 0.36, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 5
+Food hits human: 5
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2473
+Energy consumption: 0.3854
+Steps taken: 200
+Task completion time: 2.16 seconds
+------------------------
+
+Reward total: 682.07, mean force: 0.44, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 4
+Food hits human: 4
+Smoothness (higher is better): 0.0088
+Path efficiency: 0.2449
+Energy consumption: 0.3870
+Steps taken: 200
+Task completion time: 2.20 seconds
+------------------------
+
+Reward total: 857.63, mean force: 0.79, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 5
+Food hits human: 3
+Smoothness (higher is better): 0.0096
+Path efficiency: 0.2063
+Energy consumption: 0.3905
+Steps taken: 200
+Task completion time: 2.24 seconds
+------------------------
+
+Reward total: 721.72, mean force: 0.74, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0098
+Path efficiency: 0.2165
+Energy consumption: 0.4045
+Steps taken: 200
+Task completion time: 2.33 seconds
+------------------------
+
+Reward total: 720.90, mean force: 0.29, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 1
+Smoothness (higher is better): 0.0100
+Path efficiency: 0.2351
+Energy consumption: 0.3713
+Steps taken: 200
+Task completion time: 2.34 seconds
+------------------------
+
+Reward total: 769.68, mean force: 0.47, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0099
+Path efficiency: 0.2543
+Energy consumption: 0.4000
+Steps taken: 200
+Task completion time: 2.05 seconds
+------------------------
+
+Reward total: 960.23, mean force: 0.25, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 3
+Smoothness (higher is better): 0.0101
+Path efficiency: 0.2618
+Energy consumption: 0.3918
+Steps taken: 200
+Task completion time: 2.53 seconds
+------------------------
+
+Reward total: 773.62, mean force: 0.46, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 1
+Smoothness (higher is better): 0.0099
+Path efficiency: 0.2193
+Energy consumption: 0.3869
+Steps taken: 200
+Task completion time: 2.32 seconds
+------------------------
+
+Reward total: 725.90, mean force: 0.23, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 5
+Food hits human: 6
+Smoothness (higher is better): 0.0098
+Path efficiency: 0.2218
+Energy consumption: 0.4025
+Steps taken: 200
+Task completion time: 2.20 seconds
+------------------------
+
+Reward total: 643.70, mean force: 0.17, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 1
+Food hits human: 1
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2519
+Energy consumption: 0.4000
+Steps taken: 200
+Task completion time: 2.31 seconds
+------------------------
+
+Reward total: 754.06, mean force: 0.32, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0099
+Path efficiency: 0.2183
+Energy consumption: 0.3829
+Steps taken: 200
+Task completion time: 1.97 seconds
+------------------------
+
+Reward total: 967.12, mean force: 0.39, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 3
+Food hits human: 1
+Smoothness (higher is better): 0.0096
+Path efficiency: 0.2583
+Energy consumption: 0.4089
+Steps taken: 200
+Task completion time: 2.26 seconds
+------------------------
+
+Reward total: 850.97, mean force: 0.40, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0095
+Path efficiency: 0.2700
+Energy consumption: 0.4008
+Steps taken: 200
+Task completion time: 2.47 seconds
+------------------------
+
+Reward total: 701.01, mean force: 0.28, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 2
+Smoothness (higher is better): 0.0095
+Path efficiency: 0.2013
+Energy consumption: 0.3857
+Steps taken: 200
+Task completion time: 2.42 seconds
+------------------------
+
+Reward total: 709.50, mean force: 0.43, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0100
+Path efficiency: 0.2367
+Energy consumption: 0.3775
+Steps taken: 200
+Task completion time: 2.21 seconds
+------------------------
+
+Reward total: 798.93, mean force: 0.30, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0096
+Path efficiency: 0.2551
+Energy consumption: 0.3859
+Steps taken: 200
+Task completion time: 1.82 seconds
+------------------------
+
+Reward total: 899.52, mean force: 0.59, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 8
+Food hits human: 3
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2390
+Energy consumption: 0.3757
+Steps taken: 200
+Task completion time: 2.15 seconds
+------------------------
+
+Reward total: 748.32, mean force: 0.29, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 0
+Smoothness (higher is better): 0.0092
+Path efficiency: 0.2273
+Energy consumption: 0.4003
+Steps taken: 200
+Task completion time: 1.89 seconds
+------------------------
+
+Reward total: 951.35, mean force: 0.37, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 0
+Food hits human: 1
+Smoothness (higher is better): 0.0092
+Path efficiency: 0.2716
+Energy consumption: 0.3794
+Steps taken: 200
+Task completion time: 2.21 seconds
+------------------------
+
+Reward total: 948.37, mean force: 0.41, task success: 1
+
+--- Advanced Metrics ---
+Food drops: 5
+Food hits human: 5
+Smoothness (higher is better): 0.0093
+Path efficiency: 0.2623
+Energy consumption: 0.3830
+Steps taken: 200
+Task completion time: 2.11 seconds
+------------------------
+
+Reward total: 743.03, mean force: 0.45, task success: 0
+
+--- Advanced Metrics ---
+Food drops: 2
+Food hits human: 0
+Smoothness (higher is better): 0.0092
+Path efficiency: 0.2747
+Energy consumption: 0.3952
+Steps taken: 200
+Task completion time: 2.42 seconds
+------------------------
+
+Reward total: 825.23, mean force: 0.70, task success: 0
+
+ --------------------------------------------------
+ 
+trained_models_dense_reward10w
+ --------------------------------------------------
+Reward Mean: 786.6052726868043
+Reward Std: 94.288420007727
+Force Mean: 0.3774490366478488
+Force Std: 0.1895239960258485
+Task Success Mean: 0.22
+Task Success Std: 0.41424630354415964
+ --------------------------------------------------
+Advanced Metrics Averages (based on 50 samples):
+Average Smoothness: 0.0095
+Average Path Efficiency: 0.2597
+Average Energy Consumption: 0.3918
+Average Food Drops: 0.39
+Average Food Hits Human: 0.279
+Average Completion Time: 2.12 seconds
