@@ -116,67 +116,147 @@ AssistiveV1.0/
 
 ### 环境要求
 
+- Windows 10/11
 - Python 3.6 或 3.7
-- PyBullet
-- OpenAI Gym
-- Ray[rllib]
-- NumPy, Matplotlib
+- Git（已安装）
+- PyBullet、OpenAI Gym、Ray[rllib]、NumPy、Matplotlib
 
-### 安装步骤
+---
 
-1. **克隆项目**
+### 方法一：完整安装（用于训练和复现实验）
+
+#### 1. 克隆项目
+
+打开 PowerShell 或 CMD，执行：
+
 ```bash
-cd C:\Users\14666\Desktop\AssistiveV1.0
+git clone https://github.com/boerbute317/Assistive-feeding-dense-reward.git
+cd Assistive-feeding-dense-reward
+git submodule update --init --recursive
 ```
 
-2. **安装依赖**（如果使用虚拟环境）
+> **说明**：`git submodule` 命令会自动下载 Assistive Gym 框架
+
+#### 2. 创建虚拟环境
+
+```bash
+python -m pip install --user virtualenv
+python -m venv env
+.\env\Scripts\Activate.ps1
+pip install --upgrade pip
+```
+
+> **注意**：如果 PowerShell 提示权限错误，运行：`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser`
+
+#### 3. 安装依赖
+
 ```bash
 cd assistive-gym
 pip install -e .
+cd ..
 ```
 
-3. **测试环境**
+#### 4. 测试环境（可选）
+
 ```bash
+cd assistive-gym
 python test_env.py
 ```
 
-### 运行已训练模型
+如果看到环境窗口弹出，说明安装成功！
 
-**评估密集奖励模型（100K迭代）：**
+---
+
+### 方法二：仅查看代码和结果（无需安装环境）
+
+如果只想查看研究成果和代码：
+
+```bash
+git clone https://github.com/boerbute317/Assistive-feeding-dense-reward.git
+cd Assistive-feeding-dense-reward
+```
+
+然后直接查看：
+- `README.md` - 项目文档
+- `feeding.py` - 改进的环境代码
+- `*.png` - 性能对比图表
+- `*.txt` - 评估结果日志
+- `123.py`, `456.py`, `789.py` - 数据分析脚本
+
+---
+
+### ⚠️ 重要：关于训练模型文件
+
+**模型文件未包含在仓库中**（因为体积太大，~200MB+）
+
+如果需要预训练模型：
+
+**选项1：自己训练新模型（推荐）**
+
+```bash
+# 1. 将改进的feeding.py复制到框架中
+copy feeding.py assistive-gym\assistive_gym\envs\feeding.py
+
+# 2. 开始训练（约需要几小时）
+cd assistive-gym
+python assistive_gym/learn.py --env FeedingSawyer-v1 --algo ppo --train --train-timesteps 100000 --save-dir ../trained_models_custom
+```
+
+**选项2：联系获取预训练模型**
+
+如需下载预训练模型权重文件，请：
+- 提交 Issue：https://github.com/boerbute317/Assistive-feeding-dense-reward/issues
+- 说明需要哪个版本（2w/10w/50w 迭代）
+
+---
+
+### 🎨 可视化结果
+
+如果您有模型评估日志（`*.txt`文件），可以重新生成图表：
+
+```bash
+# 生成性能对比图
+python 789.py
+
+# 生成训练趋势图
+python 456.py
+
+# 计算平均指标（需要修改脚本中的日志路径）
+python 123.py
+```
+
+---
+
+### 🔧 评估已有模型（如果有模型文件）
+
 ```bash
 cd assistive-gym
-python assistive_gym/learn.py \
-    --env FeedingSawyer-v1 \
-    --algo ppo \
-    --evaluate \
-    --load-policy-path ../trained_models_dense_reward-new10w \
-    --eval-episodes 50 \
-    --verbose
+python assistive_gym/learn.py --env FeedingSawyer-v1 --algo ppo --evaluate --load-policy-path ../trained_models_dense_reward-new10w --eval-episodes 50 --verbose
 ```
 
-**评估稀疏奖励模型（100K迭代）：**
+---
+
+### 📌 常见问题
+
+**Q1: PowerShell 无法运行脚本？**
 ```bash
-python assistive_gym/learn.py \
-    --env FeedingSawyer-v1 \
-    --algo ppo \
-    --evaluate \
-    --load-policy-path ../trained_models10w \
-    --eval-episodes 50 \
-    --verbose
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
 
-### 可视化对比结果
+**Q2: 找不到 Python 命令？**
+- 使用 `python` 或 `py` 命令
+- 确保已安装 Python 3.6-3.7
 
-**生成性能对比图表：**
+**Q3: 子模块下载失败？**
 ```bash
-python 789.py  # 生成密集vs稀疏对比图
-python 456.py  # 生成训练性能趋势图
+# 手动下载 assistive-gym
+cd assistive-gym
+git clone https://github.com/Healthcare-Robotics/assistive-gym.git .
 ```
 
-**计算平均指标：**
-```bash
-python 123.py  # 需修改脚本中的日志文件路径
-```
+**Q4: 模型文件在哪里？**
+- 模型文件未上传到GitHub（太大）
+- 可以自己训练或联系作者获取
 
 ---
 
