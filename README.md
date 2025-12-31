@@ -125,6 +125,30 @@ AssistiveV1.0/
 
 ### 方法一：完整安装（用于训练和复现实验）
 
+#### 0. 前置准备（首次安装必须完成）
+
+在开始之前，请先安装以下必需软件：
+
+**1. 安装 Python 3.6.8**
+- 下载地址：https://www.python.org/ftp/python/3.6.8/python-3.6.8-amd64.exe
+- 安装时勾选 "Add Python to PATH"
+
+**2. 安装 Git**
+- 下载地址：https://git-scm.com/download/win
+- 使用默认设置安装即可
+
+**3. 安装 Microsoft Visual C++ 生成工具**
+- 下载地址：https://www.microsoft.com/en-us/download/details.aspx?id=48159
+- PyBullet 编译需要此工具
+
+**4. 安装 Visual Studio 的 C++ 生成工具**
+- 下载地址：https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019
+- ⚠️ **重要**：安装过程中，点击 "C++ 生成工具" 复选框
+
+> **说明**：这些是一次性安装，完成后可用于所有类似项目。
+
+---
+
 #### 1. 克隆项目
 
 打开 PowerShell 或 CMD，执行：
